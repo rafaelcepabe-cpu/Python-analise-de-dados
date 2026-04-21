@@ -1,0 +1,3 @@
+# Python ánalise de dados
+
+Desenvolvi um projeto de análise de dados utilizando Python, com foco em extrair insights de um conjunto de dados. Usei o Pandas para fazer a limpeza e organização das informações, tratando valores nulos e estruturando os dados. Em seguida, realizei uma análise exploratória para identificar padrões e tendências. Para a visualização, utilizei o Plotly, criando gráficos interativos que facilitam a interpretação dos dados. Como resultado, consegui identificar pontos importantes que podem auxiliar na tomada de decisão, demonstrando na prática o uso de análise de dados no dia a dia.
